@@ -2,7 +2,8 @@
 
 # Erick Carvajal
 
-### Software Engineer | Full-Stack Development | Backend Integrations & Automation
+### Software Engineer | Full-Stack Development | Technical Support
+### Backend Integrations & Automation · Blockchain
 
 Building practical software, connecting systems, and exploring emerging technologies.
 
@@ -57,7 +58,7 @@ An end-to-end project developed iteratively throughout a hands-on blockchain eng
 
 - **Token-2022:** On-chain loyalty points and service redemption.
 - **Metaplex Core:** NFT-based customer recognition milestones.
-- **Solana Actions & Blinks:** Wallet verification and interactive transaction workflows.
+- **Solana Actions & Blinks:** The integration layer that brings MotoLedger's loyalty, customer, and service-redemption workflows together through wallet verification and interactive transaction flows.
 - **Solana Agent Kit:** AI-powered access to on-chain program data.
 
 **Repositories:** [Token-2022](https://github.com/neocarvajal/moto-ledger-token-2022) · [Metaplex Core](https://github.com/neocarvajal/moto-ledger-nfts-metaplex-core) · [Actions & Blinks](https://github.com/neocarvajal/moto-ledger-actions-blinks) · [Agent Kit](https://github.com/neocarvajal/moto-ledger-solana-agent-kit)
