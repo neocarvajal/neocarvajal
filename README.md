@@ -7,7 +7,7 @@
 
 Building practical software, connecting systems, and exploring emerging technologies.
 
-[LinkedIn](https://www.linkedin.com/in/neocarvajal/) · [Portfolio](https://neocarvajal.github.io/) · [GitHub](https://github.com/neocarvajal)
+[LinkedIn](https://www.linkedin.com/in/neocarvajal/)
 
 </div>
 
@@ -20,8 +20,6 @@ I'm a Software Engineer driven by curiosity, problem-solving, and the process of
 I enjoy developing applications, working across frontend and backend, integrating APIs and external services, and automating workflows. My technical interests include full-stack development, backend systems, developer tools, AI integrations, and blockchain technology.
 
 Beyond development, my background in technical support, growth, and talent acquisition has strengthened my communication, problem-solving, and cross-functional collaboration skills. These experiences shape how I approach technology: understanding people's needs, connecting ideas, and building practical solutions.
-
-Always curious. Always building. One block at a time.
 
 ## Focus Areas
 
@@ -68,9 +66,3 @@ An end-to-end project developed iteratively throughout a hands-on blockchain eng
 A workflow automation project exploring scheduled execution, application interfaces, and integrations with Solana-related services.
 
 [Repository](https://github.com/neocarvajal/solana-workflow)
-
----
-
-## Connect
-
-[LinkedIn](https://www.linkedin.com/in/neocarvajal/) · [Personal Website](https://neocarvajal.github.io/) · [GitHub](https://github.com/neocarvajal)
