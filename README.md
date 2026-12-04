@@ -2,12 +2,12 @@
 
 # Erick Carvajal
 
-### Software Engineer | Full-Stack Development | Technical Support
-### Backend Integrations & Automation · Blockchain
+### Software Engineer | Full-Stack Development | Backend & API Integrations
+### Automation · Blockchain · Web3 Solutions
 
 Building practical software, connecting systems, and exploring emerging technologies.
 
-[LinkedIn](https://www.linkedin.com/in/neocarvajal/)
+[LinkedIn](https://www.linkedin.com/in/neocarvajal/) · [GitHub](https://github.com/neocarvajal)
 
 </div>
 
@@ -15,19 +15,22 @@ Building practical software, connecting systems, and exploring emerging technolo
 
 ## About
 
-I'm a Software Engineer driven by curiosity, problem-solving, and the process of turning ideas into functional software.
+I'm a Software Engineer focused on building useful software, connecting systems, and solving technical problems across applications and platforms.
 
-I enjoy developing applications, working across frontend and backend, integrating APIs and external services, and automating workflows. My technical interests include full-stack development, backend systems, developer tools, AI integrations, and blockchain technology.
+My experience spans full-stack development, backend services, API integrations, workflow automation, and technical troubleshooting. In blockchain, my learning path began with the **Ethereum and EVM ecosystem**—including Ethereum, Solidity, smart contracts, OpenZeppelin, and decentralized applications—and has expanded into hands-on development on **Solana**, using Rust, Anchor, Token-2022, Metaplex Core, and Solana Actions.
 
-Beyond development, my background in technical support, growth, and talent acquisition has strengthened my communication, problem-solving, and cross-functional collaboration skills. These experiences shape how I approach technology: understanding people's needs, connecting ideas, and building practical solutions.
+I enjoy working at the intersection of engineering and people: understanding technical requirements, investigating integration issues, documenting solutions, and helping teams and developers make technology work. My background also includes technical support, growth, talent acquisition, and community initiatives, strengthening my communication and cross-functional collaboration skills.
+
+I'm interested in opportunities across software engineering, technical solutions, backend integrations, automation, and Web3 development.
 
 ## Focus Areas
 
-- **Software Development:** Full-stack applications, frontend experiences, and backend services.
-- **Backend & Integrations:** APIs, third-party services, system connectivity, and workflow automation.
-- **Technical Support:** Troubleshooting, technical problem-solving, and helping people work through technology challenges.
-- **Blockchain Development:** Solana programs, smart contract integrations, digital assets, and on-chain workflows.
-- **AI & Automation:** Exploring AI-powered tools, agents, and ways to improve software workflows.
+- **Software Engineering:** Full-stack applications, frontend experiences, backend services, and application architecture.
+- **Backend & API Integrations:** REST APIs, third-party services, system connectivity, and integration workflows.
+- **Automation & Developer Tools:** Workflow automation, AI-powered tools, agents, and process improvement.
+- **Blockchain & Web3:** EVM fundamentals, Ethereum, Solidity, smart contracts, and hands-on Solana development.
+- **Technical Solutions:** Troubleshooting, technical investigation, documentation, and support for users and developers.
+- **Developer Ecosystem:** Community engagement, knowledge sharing, and collaboration across technical initiatives.
 
 ## Tech Stack
 
@@ -36,6 +39,7 @@ Beyond development, my background in technical support, growth, and talent acqui
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
+![Solidity](https://img.shields.io/badge/Solidity-363636?style=for-the-badge&logo=solidity&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 
 **Frontend**
@@ -45,6 +49,7 @@ Beyond development, my background in technical support, growth, and talent acqui
 
 **Blockchain**
 
+![Ethereum](https://img.shields.io/badge/Ethereum-3C3C3D?style=for-the-badge&logo=ethereum&logoColor=white)
 ![Solana](https://img.shields.io/badge/Solana-9945FF?style=for-the-badge&logo=solana&logoColor=white)
 ![Anchor](https://img.shields.io/badge/Anchor-000000?style=for-the-badge&logo=anchor&logoColor=white)
 
@@ -52,11 +57,11 @@ Beyond development, my background in technical support, growth, and talent acqui
 
 ### MotoLedger — Web3 Loyalty & Dealership Platform
 
-An end-to-end project developed iteratively throughout a hands-on blockchain engineering bootcamp. MotoLedger brings together dealership and customer workflows with several Solana technologies in one evolving product.
+An end-to-end project developed iteratively throughout a hands-on blockchain engineering track. MotoLedger brings dealership and customer workflows together through several Solana technologies.
 
 - **Token-2022:** On-chain loyalty points and service redemption.
 - **Metaplex Core:** NFT-based customer recognition milestones.
-- **Solana Actions & Blinks:** The integration layer that brings MotoLedger's loyalty, customer, and service-redemption workflows together through wallet verification and interactive transaction flows.
+- **Solana Actions & Blinks:** Wallet-aware, interactive workflows connecting customers with eligible loyalty services and on-chain transactions.
 - **Solana Agent Kit:** AI-powered access to on-chain program data.
 
 **Repositories:** [Token-2022](https://github.com/neocarvajal/moto-ledger-token-2022) · [Metaplex Core](https://github.com/neocarvajal/moto-ledger-nfts-metaplex-core) · [Actions & Blinks](https://github.com/neocarvajal/moto-ledger-actions-blinks) · [Agent Kit](https://github.com/neocarvajal/moto-ledger-solana-agent-kit)
@@ -66,3 +71,14 @@ An end-to-end project developed iteratively throughout a hands-on blockchain eng
 A workflow automation project exploring scheduled execution, application interfaces, and integrations with Solana-related services.
 
 [Repository](https://github.com/neocarvajal/solana-workflow)
+
+## Blockchain Learning
+
+My blockchain journey started with Ethereum and EVM development fundamentals and has continued through ecosystem-focused bootcamps and practical projects.
+
+- **Ethereum & Solidity — Platzi (2023):** Ethereum for Developers, Ethereum Developer Program, Introduction to Solidity, Introduction to OpenZeppelin, Blockchain Development: Smart Contracts, and Introduction to Decentralized Application Development.
+- **Chainlink Bootcamp — Chainlink (2024):** Completed the April 2024 bootcamp, including its practical tasks.
+- **Billion Reasons to Build Bootcamp — Push Protocol (2024):** Participated in the global bootcamp.
+- **Advanced Bootcamp: Solana Engineering Track — WayLearn / Solana Foundation (2026):** Hands-on development with Rust, Anchor, Solana accounts, and a web application.
+
+These learning experiences provide a foundation across EVM and Solana. My most recent hands-on blockchain development has focused on Solana.
