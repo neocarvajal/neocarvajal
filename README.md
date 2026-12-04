@@ -52,6 +52,7 @@ I'm interested in opportunities across software engineering, technical solutions
 ![Ethereum](https://img.shields.io/badge/Ethereum-3C3C3D?style=for-the-badge&logo=ethereum&logoColor=white)
 ![Solana](https://img.shields.io/badge/Solana-9945FF?style=for-the-badge&logo=solana&logoColor=white)
 ![Anchor](https://img.shields.io/badge/Anchor-000000?style=for-the-badge&logo=anchor&logoColor=white)
+![OpenZeppelin](https://img.shields.io/badge/OpenZeppelin-4E5EE4?style=for-the-badge&logo=openzeppelin&logoColor=white)
 
 ## Selected Work
 
@@ -72,13 +73,18 @@ A workflow automation project exploring scheduled execution, application interfa
 
 [Repository](https://github.com/neocarvajal/solana-workflow)
 
-## Blockchain Learning
+## Blockchain Learning & Community
 
-My blockchain journey started with Ethereum and EVM development fundamentals and has continued through ecosystem-focused bootcamps and practical projects.
+My blockchain journey started with Ethereum and EVM development fundamentals and has continued through ecosystem-focused bootcamps, community participation, and practical projects.
 
 - **Ethereum & Solidity — Platzi (2023):** Ethereum for Developers, Ethereum Developer Program, Introduction to Solidity, Introduction to OpenZeppelin, Blockchain Development: Smart Contracts, and Introduction to Decentralized Application Development.
 - **Chainlink Bootcamp — Chainlink (2024):** Completed the April 2024 bootcamp, including its practical tasks.
 - **Billion Reasons to Build Bootcamp — Push Protocol (2024):** Participated in the global bootcamp.
 - **Advanced Bootcamp: Solana Engineering Track — WayLearn / Solana Foundation (2026):** Hands-on development with Rust, Anchor, Solana accounts, and a web application.
+- **Developer Community:** Academy Allstars Venezuela, supporting developer learning and ecosystem activities.
 
 These learning experiences provide a foundation across EVM and Solana. My most recent hands-on blockchain development has focused on Solana.
+
+---
+
+Always curious. Always building. One block at a time.
