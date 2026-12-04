@@ -7,7 +7,7 @@
 
 Building practical software, connecting systems, and exploring emerging technologies.
 
-[LinkedIn](https://www.linkedin.com/in/neocarvajal/) · [GitHub](https://github.com/neocarvajal)
+[LinkedIn](https://www.linkedin.com/in/neocarvajal/)
 
 </div>
 
@@ -87,4 +87,4 @@ These learning experiences provide a foundation across EVM and Solana. My most r
 
 ---
 
-Always curious. Always building. One block at a time.
+Always curious. Always building. 🔧
