@@ -56,27 +56,19 @@ I'm interested in opportunities across software engineering, technical solutions
 
 ## Selected Work
 
-### Solanatiers — Creator Memberships & Token-Gated Communities
+### Solana Workflow — Visual Automation for Solana
 
-A decentralized creator platform on Solana that lets creators monetize exclusive content through NFT memberships, token-gated access, and on-chain subscriptions.
+A visual workflow builder to automate Solana operations with triggers, on-chain actions, alerts, and scheduled execution.
 
-- **Memberships & access:** NFT memberships and token-gated content for creator communities.
-- **Payments:** Direct USDC payment flows to creators, without centralized intermediaries.
-- **On-chain architecture:** Anchor programs, PDA-based accounts, SPL tokens, and programmable NFTs (pNFTs).
-- **Creator economy primitives:** On-chain creator/user profiles, content collections, and scalable Solana foundations (with a path toward Metaplex Core assets).
+- **Visual builder:** Drag-and-drop canvas to compose workflows with triggers and action nodes.
+- **Triggers:** Schedule (interval/calendar/one-off), Price Monitor, DexScreener pair, Raydium pool, and Webhook input.
+- **Actions & integrations:** Wallet transfer, token swap (Jupiter/Raydium), HTTP request, AI decision, alerts, DexScreener/Raydium lookups, and CLMM position/harvest steps.
+- **Execution modes:** Manual runs, notify-only automation, and vault-funded automated execution bounded by on-chain policy/limits (server crank).
+- **Alerts & delivery:** In-app, Telegram, Discord, Email, and WhatsApp notifications.
+- **Publishing & persistence:** Workflow JSON stored on IPFS with on-chain workflow reference, plus Supabase-backed scheduling/execution.
+- **Stack:** Next.js, TypeScript, Supabase, Solana web3/SPL.
 
-**Repository:** [solanatiers](https://github.com/neocarvajal/solanatiers)
-
-### WorldCup PredMarket — Decentralized Prediction Market on Solana
-
-A decentralized prediction market for the 2026 World Cup where users bet on match outcomes with USDT collateral, settled with verifiable on-chain oracle data.
-
-- **Markets & escrow:** 1×2 and Over/Under markets with USDT locked in Anchor program escrows.
-- **Oracle settlement:** Auto-settlement using TxLINE oracle Merkle proofs (CPI/on-chain verification), plus manual claim/cancel flows.
-- **Live product experience:** Real-time odds and scores, match timeline/events, portfolio tracking, and in-app/push notifications.
-- **Wallet-ready UX:** Multi-wallet support, on-chain profile, USDT faucet, and bilingual docs.
-
-**Live:** [worldcup-hackathon.vercel.app](https://worldcup-hackathon.vercel.app) · **Repository:** [worldcup-predmarket](https://github.com/neocarvajal/worldcup-predmarket)
+**Repo:** [solana-workflow](https://github.com/neocarvajal/solana-workflow)
 
 ### MotoLedger — Web3 Loyalty & Dealership Platform
 
@@ -87,13 +79,29 @@ An end-to-end project developed iteratively throughout a hands-on blockchain eng
 - **Solana Actions & Blinks:** Wallet-aware, interactive workflows connecting customers with eligible loyalty services and on-chain transactions.
 - **Solana Agent Kit:** AI-powered access to on-chain program data.
 
-**Repositories:** [Token-2022](https://github.com/neocarvajal/moto-ledger-token-2022) · [Metaplex Core](https://github.com/neocarvajal/moto-ledger-nfts-metaplex-core) · [Actions & Blinks](https://github.com/neocarvajal/moto-ledger-actions-blinks) · [Agent Kit](https://github.com/neocarvajal/moto-ledger-solana-agent-kit)
+**Repos:** [moto-ledger-token-2022](https://github.com/neocarvajal/moto-ledger-token-2022) · [moto-ledger-nfts-metaplex-core](https://github.com/neocarvajal/moto-ledger-nfts-metaplex-core) · [moto-ledger-actions-blinks](https://github.com/neocarvajal/moto-ledger-actions-blinks) · [moto-ledger-solana-agent-kit](https://github.com/neocarvajal/moto-ledger-solana-agent-kit)
 
-### Solana Workflow
+### WorldCup PredMarket — Decentralized Prediction Market on Solana
 
-A workflow automation project exploring scheduled execution, application interfaces, and integrations with Solana-related services.
+A decentralized prediction market for the 2026 World Cup where users bet on match outcomes with USDT collateral, settled with verifiable on-chain oracle data.
 
-[Repository](https://github.com/neocarvajal/solana-workflow)
+- **Markets & escrow:** 1×2 and Over/Under markets with USDT locked in Anchor program escrows.
+- **Oracle settlement:** Auto-settlement using TxLINE oracle Merkle proofs (CPI/on-chain verification), plus manual claim/cancel flows.
+- **Live product experience:** Real-time odds and scores, match timeline/events, portfolio tracking, and in-app/push notifications.
+- **Wallet-ready UX:** Multi-wallet support, on-chain profile, USDT faucet, and bilingual docs.
+
+**Live:** [worldcup-hackathon.vercel.app](https://worldcup-hackathon.vercel.app) · **Repo:** [worldcup-predmarket](https://github.com/neocarvajal/worldcup-predmarket)
+
+### Solanatiers — Creator Memberships & Token-Gated Communities
+
+A decentralized creator platform on Solana that lets creators monetize exclusive content through NFT memberships, token-gated access, and on-chain subscriptions.
+
+- **Memberships & access:** NFT memberships and token-gated content for creator communities.
+- **Payments:** Direct USDC payment flows to creators, without centralized intermediaries.
+- **On-chain architecture:** Anchor programs, PDA-based accounts, SPL tokens, and programmable NFTs (pNFTs).
+- **Creator economy primitives:** On-chain creator/user profiles, content collections, and scalable Solana foundations (with a path toward Metaplex Core assets).
+
+**Repo:** [solanatiers](https://github.com/neocarvajal/solanatiers)
 
 ## Blockchain Learning & Community
 
