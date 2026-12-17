@@ -70,6 +70,8 @@ A visual workflow builder to automate Solana operations with triggers, on-chain 
 
 **Repo:** [solana-workflow](https://github.com/neocarvajal/solana-workflow)
 
+---
+
 ### MotoLedger — Web3 Loyalty & Dealership Platform
 
 An end-to-end project developed iteratively throughout a hands-on blockchain engineering track. MotoLedger brings dealership and customer workflows together through several Solana technologies.
@@ -81,6 +83,8 @@ An end-to-end project developed iteratively throughout a hands-on blockchain eng
 
 **Repos:** [moto-ledger-token-2022](https://github.com/neocarvajal/moto-ledger-token-2022) · [moto-ledger-nfts-metaplex-core](https://github.com/neocarvajal/moto-ledger-nfts-metaplex-core) · [moto-ledger-actions-blinks](https://github.com/neocarvajal/moto-ledger-actions-blinks) · [moto-ledger-solana-agent-kit](https://github.com/neocarvajal/moto-ledger-solana-agent-kit)
 
+---
+
 ### WorldCup PredMarket — Decentralized Prediction Market on Solana
 
 A decentralized prediction market for the 2026 World Cup where users bet on match outcomes with USDT collateral, settled with verifiable on-chain oracle data.
@@ -91,6 +95,8 @@ A decentralized prediction market for the 2026 World Cup where users bet on matc
 - **Wallet-ready UX:** Multi-wallet support, on-chain profile, USDT faucet, and bilingual docs.
 
 **Live:** [worldcup-hackathon.vercel.app](https://worldcup-hackathon.vercel.app) · **Repo:** [worldcup-predmarket](https://github.com/neocarvajal/worldcup-predmarket)
+
+---
 
 ### Solanatiers — Creator Memberships & Token-Gated Communities
 
