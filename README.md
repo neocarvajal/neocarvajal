@@ -56,6 +56,28 @@ I'm interested in opportunities across software engineering, technical solutions
 
 ## Selected Work
 
+### Solanatiers — Creator Memberships & Token-Gated Communities
+
+A decentralized creator platform on Solana that lets creators monetize exclusive content through NFT memberships, token-gated access, and on-chain subscriptions.
+
+- **Memberships & access:** NFT memberships and token-gated content for creator communities.
+- **Payments:** Direct USDC payment flows to creators, without centralized intermediaries.
+- **On-chain architecture:** Anchor programs, PDA-based accounts, SPL tokens, and programmable NFTs (pNFTs).
+- **Creator economy primitives:** On-chain creator/user profiles, content collections, and scalable Solana foundations (with a path toward Metaplex Core assets).
+
+**Repository:** [solanatiers](https://github.com/neocarvajal/solanatiers)
+
+### WorldCup PredMarket — Decentralized Prediction Market on Solana
+
+A decentralized prediction market for the 2026 World Cup where users bet on match outcomes with USDT collateral, settled with verifiable on-chain oracle data.
+
+- **Markets & escrow:** 1×2 and Over/Under markets with USDT locked in Anchor program escrows.
+- **Oracle settlement:** Auto-settlement using TxLINE oracle Merkle proofs (CPI/on-chain verification), plus manual claim/cancel flows.
+- **Live product experience:** Real-time odds and scores, match timeline/events, portfolio tracking, and in-app/push notifications.
+- **Wallet-ready UX:** Multi-wallet support, on-chain profile, USDT faucet, and bilingual docs.
+
+**Live:** [worldcup-hackathon.vercel.app](https://worldcup-hackathon.vercel.app) · **Repository:** [worldcup-predmarket](https://github.com/neocarvajal/worldcup-predmarket)
+
 ### MotoLedger — Web3 Loyalty & Dealership Platform
 
 An end-to-end project developed iteratively throughout a hands-on blockchain engineering track. MotoLedger brings dealership and customer workflows together through several Solana technologies.
